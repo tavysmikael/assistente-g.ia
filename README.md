@@ -1,6 +1,6 @@
 # Chatbot GGia  — Assistente de IA com streaming em tempo real
 
-> Projeto desacoplado do **HUB-AGR** (portal interno da Agência Goiana de Regulação).  
+> Projeto desacoplado do **HUB-AGR** (Agência Goiana de Regulação), com a remoção de partes que continha dados sensesiveis da empresa.  
 > Demonstra uma arquitetura de chatbot com IA local, streaming SSE e 
 > design de agentes especializados.
 
