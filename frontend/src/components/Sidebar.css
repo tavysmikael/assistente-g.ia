@@ -1,0 +1,202 @@
+.sidebar {
+  width: 220px;
+  flex-shrink: 0;
+  background: #fafafa;
+  border-right: 0.5px solid #e4e4e7;
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  overflow: hidden;
+  transition: width 0.2s ease;
+}
+
+body.dark .sidebar {
+  background: #111113;
+  border-color: #1f1f1f;
+}
+
+.sidebar--collapsed {
+  width: 48px;
+  align-items: center;
+  padding-top: 14px;
+}
+
+.sidebar__toggle {
+  background: none;
+  border: 0.5px solid #e4e4e7;
+  border-radius: 6px;
+  width: 28px;
+  height: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #71717a;
+}
+
+body.dark .sidebar__toggle {
+  border-color: #2e2e2e;
+  color: #a1a1aa;
+}
+
+/* ── Topo ───────────────────────────────────────────────── */
+.sidebar__top {
+  padding: 14px 12px;
+  border-bottom: 0.5px solid #e4e4e7;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+body.dark .sidebar__top {
+  border-color: #1f1f1f;
+}
+
+.sidebar__brand {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.sidebar__logo {
+  width: 28px;
+  height: 28px;
+  border-radius: 7px;
+  background: #104783;
+  color: #fff;
+  font-size: 12px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.sidebar__name {
+  font-size: 14px;
+  font-weight: 600;
+  color: #18181b;
+}
+
+body.dark .sidebar__name { color: #f4f4f5; }
+
+.sidebar__actions {
+  display: flex;
+  gap: 6px;
+}
+
+.sidebar__new-chat {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 10px;
+  border: 0.5px solid #d1d1d6;
+  border-radius: 8px;
+  background: transparent;
+  color: #52525b;
+  font-size: 12.5px;
+  transition: all 0.15s;
+}
+
+.sidebar__new-chat:hover {
+  background: #f4f4f5;
+  color: #18181b;
+}
+
+body.dark .sidebar__new-chat {
+  border-color: #2e2e2e;
+  color: #a1a1aa;
+}
+
+body.dark .sidebar__new-chat:hover {
+  background: #1a1a1a;
+  color: #f4f4f5;
+}
+
+.sidebar__collapse {
+  width: 28px;
+  height: 28px;
+  border: 0.5px solid #e4e4e7;
+  border-radius: 6px;
+  background: transparent;
+  color: #a1a1aa;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.15s;
+  flex-shrink: 0;
+}
+
+.sidebar__collapse:hover {
+  background: #f4f4f5;
+  color: #52525b;
+}
+
+body.dark .sidebar__collapse {
+  border-color: #2e2e2e;
+}
+
+/* ── Lista ──────────────────────────────────────────────── */
+.sidebar__list {
+  flex: 1;
+  overflow-y: auto;
+  padding: 6px 6px 12px;
+}
+
+.sidebar__list::-webkit-scrollbar { width: 3px; }
+.sidebar__list::-webkit-scrollbar-thumb {
+  background: #e4e4e7;
+  border-radius: 3px;
+}
+
+.sidebar__empty {
+  font-size: 12.5px;
+  color: #a1a1aa;
+  text-align: center;
+  padding: 2rem 1rem;
+}
+
+.sidebar__section {
+  font-size: 11px;
+  color: #a1a1aa;
+  letter-spacing: 0.04em;
+  padding: 10px 8px 4px;
+}
+
+.sidebar__item {
+  width: 100%;
+  text-align: left;
+  display: block;
+  padding: 7px 10px;
+  border-radius: 6px;
+  border: none;
+  background: transparent;
+  color: #52525b;
+  font-size: 13px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  transition: all 0.12s;
+  margin-bottom: 1px;
+}
+
+.sidebar__item:hover {
+  background: #f0f0f0;
+  color: #18181b;
+}
+
+.sidebar__item--active {
+  background: #ffffff;
+  color: #18181b;
+  font-weight: 500;
+  border: 0.5px solid #e4e4e7 !important;
+}
+
+body.dark .sidebar__item { color: #a1a1aa; }
+body.dark .sidebar__item:hover { background: #1a1a1a; color: #f4f4f5; }
+body.dark .sidebar__item--active {
+  background: #0b0b0c;
+  color: #f4f4f5;
+  border-color: #2e2e2e !important;
+}

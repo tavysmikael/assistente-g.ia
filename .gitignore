@@ -1,0 +1,16 @@
+# Dependências 
+node_modules/
+
+# Build gerado 
+dist/
+build/
+
+# Variáveis de ambiente 
+.env
+
+# Arquivos do sistema operacional
+.DS_Store
+Thumbs.db
+
+# Cache do TypeScript
+*.tsbuildinfo
