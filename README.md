@@ -1,4 +1,4 @@
-# GGia Chat — Assistente de IA com streaming em tempo real
+# Chatbot GGia  — Assistente de IA com streaming em tempo real
 
 > Projeto desacoplado do **HUB-AGR** (portal interno da Agência Goiana de Regulação).  
 > Demonstra uma arquitetura de chatbot com IA local, streaming SSE e 
