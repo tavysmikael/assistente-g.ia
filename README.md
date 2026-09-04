@@ -1,4 +1,4 @@
-# Chatbot GGia  — Assistente de IA com streaming em tempo real
+# Chatbot G.ia  — Assistente de IA com streaming em tempo real
 
 > Projeto desacoplado do **HUB-AGR** (Agência Goiana de Regulação), com a remoção de partes que continha dados sensesiveis da empresa.  
 > Demonstra uma arquitetura de chatbot com IA local, streaming SSE e 
@@ -21,7 +21,7 @@ standalone, demonstrando o conceito de **Bounded Context** — uma prática
 do Domain-Driven Design onde módulos com responsabilidades bem definidas
 podem existir e evoluir de forma independente.
 
-O assistente se chama **GGia** (sigla interna da AGR) e foi projetado
+O assistente se chama **G.ia** (sigla interna da AGR) e foi projetado
 para responder dúvidas sobre processos internos, regulamentações e
 ferramentas do portal.
 
